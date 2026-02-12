@@ -1,0 +1,6 @@
+# Ignore PowerShell cache files
+PowerShell/Cache/
+
+# Ignore Excel exports
+*.xlsx
+*.xls
